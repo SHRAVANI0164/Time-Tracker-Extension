@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Site Time Tracker</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <h2>Site Time Tracker</h2>
+
+    <div id="usageReport" class="usage-report">Loading usage...</div>
+
+    <hr />
+
+    <h3>Set Time Limit (minutes)</h3>
+    <form id="limitForm" class="limit-form">
+      <input
+        type="text"
+        id="domainInput"
+        placeholder="example.com"
+        required
+        autocomplete="off"
+      />
+      <input
+        type="number"
+        id="limitInput"
+        min="1"
+        placeholder="Limit (minutes)"
+        required
+      />
+      <button type="submit">Set Limit</button>
+    </form>
+
+    <button id="clearLimitsBtn" class="clear-btn">Clear All Limits</button>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
